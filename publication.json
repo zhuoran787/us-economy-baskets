@@ -1,55 +1,55 @@
 {
-  "as_of": "2026-11-20",
+  "as_of": "2026-11-27",
   "history_start": "2024-03-27",
-  "config_hash": "37f60f361f110d23eb98b9f4b5fbb35937f5a57695136c715693e2c79ee05aea",
-  "html_sha256": "65894deb19de0ccadfdc0dbd4f9fc87df4c15df2b00cd00b3847276e877711fd",
+  "config_hash": "4c64159c72b12cfade0a9385fe2add690d30039b3eefe97c4ced9121fe91ea22",
+  "html_sha256": "c526689afd428927c8b9ce3edb119f0ef83d661f86aa20ce72540b4fcce62f84",
   "baskets": 30,
   "stocks": 273,
   "regions": [
     {
       "id": "us",
-      "as_of": "2026-11-20",
+      "as_of": "2026-11-27",
       "baskets": 9,
       "stocks": 89,
       "carried_days": 0
     },
     {
       "id": "europe",
-      "as_of": "2026-11-20",
+      "as_of": "2026-11-27",
       "baskets": 5,
       "stocks": 44,
       "carried_days": 1
     },
     {
       "id": "japan",
-      "as_of": "2026-11-20",
+      "as_of": "2026-11-27",
       "baskets": 5,
       "stocks": 44,
       "carried_days": 0
     },
     {
       "id": "southeast_asia",
-      "as_of": "2026-11-20",
+      "as_of": "2026-11-27",
       "baskets": 5,
       "stocks": 44,
-      "carried_days": 0
+      "carried_days": 4
     },
     {
       "id": "global_economy",
-      "as_of": "2026-11-20",
+      "as_of": "2026-11-27",
       "baskets": 4,
       "stocks": 36,
       "carried_days": 7
     },
     {
       "id": "global_ai",
-      "as_of": "2026-11-20",
+      "as_of": "2026-11-27",
       "baskets": 2,
       "stocks": 16,
       "carried_days": 2
     }
   ],
-  "carried_days": 10,
+  "carried_days": 14,
   "url": "https://zhuoran787.github.io/us-economy-baskets/",
   "sections": [
     {
